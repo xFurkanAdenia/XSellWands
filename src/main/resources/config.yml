@@ -1,0 +1,20 @@
+####################
+# XSellWands By xFurkanAdenia
+# Version: 1.0.0
+###################
+prefix: "&aXSellWands &8» &f"
+locale: tr_TR
+container-blacklist: []
+
+# when player sell item, removes specified amount from sell wand.
+uses-per-sell: 1
+
+# you can set diffrent amount for any container.
+# -1 for default (uses-per-sell)
+# (Optional) you can leave empty.
+containers:
+  ENDER_CHEST:
+    uses-per-sell: 3 # it removes specified amount from uses.
+    sell-multiplier: 1 # it sets sell-multiplier to specified amount.
+    extra-sell-multiplier: 1 # it adds specified multiplier to sell wand's sell multiplier.
+remove-wand-on-uses-finish: true # if sell wand's uses 0 or lesser, it removes sell wand.

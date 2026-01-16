@@ -1,0 +1,8 @@
+no-permission: "%prefix%&cYetkin yok!"
+reloaded: "%prefix%&aEklenti konfigürasyonları başarıylaa yeniden yüklendi!"
+sell-container: "%prefix%&a%selled_items_formatted% &7eşya satarak &6%earned_formatted%⛃ &7kazandın!"
+not-have-sellable-item: "%prefix%&cSatılabilcek eşya yok!"
+wand-removed-uses-end: "%prefix%&cSatış çubuğunuzun kullanım hakkı bittiği için silindi!"
+wand-uses-not-enough: "%prefix%&cSatış Çubuğunuz Kullanım hakkı yetersiz!"
+usages:
+  give: "%prefix%&cKullanım: &e/xsellwands give <satış-çubuğu> <oyuncu> [<miktar>]"

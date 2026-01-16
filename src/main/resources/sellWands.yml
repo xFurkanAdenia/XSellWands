@@ -1,0 +1,50 @@
+basic_sellWand:
+  material: STICK
+  displayName: "&aBasic Sellwand (%usage_max%)"
+  glow: true
+  max-uses: 300
+  sell-multiplier: 1.0
+  lore:
+    - "&7"
+    - "&7You can sell items in chests with this!"
+    - "&7"
+    - "&7Remaining Usage: &f%usage_remaining%"
+    - "&7Sell Multiplier: &f%sellMultiplier_formatted%"
+
+better_sellWand:
+  material: BLAZE_ROD
+  displayName: "&bBetter Sellwand (%usage_max%)"
+  glow: true
+  max-uses: 800
+  lore:
+    - "&7"
+    - "&7Sells items faster and lasts longer!"
+    - "&7"
+    - "&7Remaining Usage: &f%usage_remaining%"
+    - "&7Sell Multiplier: &f%sellMultiplier_formatted%"
+
+advanced_sellWand:
+  material: GOLDEN_HOE
+  displayName: "&eAdvanced Sellwand (%usage_max%)"
+  glow: true
+  max-uses: 2000
+  sell-multiplier: 1.3
+  lore:
+    - "&7"
+    - "&7A professional wand with great durability."
+    - "&7"
+    - "&7Remaining Usage: &f%usage_remaining%"
+    - "&7Sell Multiplier: &f%sellMultiplier_formatted%"
+
+legendary_sellWand:
+  material: NETHERITE_HOE
+  displayName: "&6&lLegendary Sellwand (%usage_max%)"
+  glow: true
+  max-uses: 5000
+  sell-multiplier: 1.7
+  lore:
+    - "&7"
+    - "&7The ultimate wand of the richest merchants."
+    - "&7"
+    - "&7Remaining Usage: &f%usage_remaining%"
+    - "&7Sell Multiplier: &f%sellMultiplier_formatted%"
